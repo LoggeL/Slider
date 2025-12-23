@@ -1,0 +1,14 @@
+company_name: "Global Logistics Corp"
+industry: "Logistics & Supply Chain"
+size: "10,000+ Employees"
+known_challenges:
+  - "Increasing fuel costs"
+  - "Inefficient route planning"
+pain_points:
+  - "Manual scheduling takes too much time"
+  - "High rate of delivery delays"
+decision_makers:
+  - role: "COO"
+    priorities: ["Efficiency", "Cost reduction"]
+budget_range: "$1M - $5M"
+timeline: "6 months"

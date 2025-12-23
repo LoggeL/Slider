@@ -1,0 +1,20 @@
+system: |
+  You are generating high-quality assets for business presentations.
+  
+  ## Brand Style
+  {style_guide}
+  
+  ## Requirements
+  - No text in images.
+  - Professional, clean, and modern.
+  - High resolution and clear subjects.
+
+templates:
+  generate:
+    user: |
+      Generate an image for a slide.
+      
+      Description: {description}
+      Context: {context}
+      Mood: {mood}
+      Aspect Ratio: {aspect_ratio}

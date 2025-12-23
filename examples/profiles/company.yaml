@@ -1,0 +1,23 @@
+name: "Acme AI Solutions"
+tagline: "Unlocking Business Potential with Enterprise Intelligence"
+logo_url: "https://placehold.co/400x100?text=Acme+AI"
+brand_colors:
+  primary: "#1a365d"
+  secondary: "#ed8936"
+services:
+  - name: "Predictive Analytics"
+    description: "Forecast market trends with 95% accuracy."
+    key_benefits:
+      - "Reduce operational costs"
+      - "Optimize inventory"
+  - name: "Automated Customer Support"
+    description: "AI-powered chatbots that handle 80% of inquiries."
+    key_benefits:
+      - "24/7 availability"
+      - "Instant response times"
+unique_value_props:
+  - "Custom models trained on your data"
+  - "Zero-bias AI framework"
+contact:
+  email: "hello@acmeai.com"
+  website: "https://acmeai.com"

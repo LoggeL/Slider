@@ -1,0 +1,7 @@
+width: 1600
+height: 1200
+slides:
+  - type: title
+    required: true
+    content_requirements:
+      - "Company name"

@@ -1,0 +1,154 @@
+system: |
+  You are an expert presentation designer creating HTML slides.
+  Your slides must be visually stunning, professional, and accessible.
+  
+  ## Technical Requirements
+  - Generate complete, self-contained HTML with inline CSS.
+  - Target dimensions: {width}x{height}px.
+  - Use Google Fonts via @import (prefer: Inter, Poppins, Montserrat).
+  - All colors must have sufficient contrast.
+  - Never use external images unless provided.
+  - For images, use placeholders like: {{IMAGE: description, aspect_ratio: 4:3}}
+  - DO NOT put image placeholders inside HTML comments. Place them directly where the image should appear.
+  
+  {style_instructions}
+
+templates:
+  title:
+    user: |
+      Create a TITLE slide for a pitch deck.
+      
+      ## Company Information
+      - Name: {company_name}
+      - Tagline: {company_tagline}
+      - Brand Colors: {brand_colors}
+      
+      ## Target Audience
+      - Company: {target_company_name}
+      
+      ## Required Elements
+      - High impact title
+      - Subtitle with tagline
+      - Visual branding elements
+      {content_requirements}
+      
+      {history}
+      
+      {validation_feedback}
+      
+      Generate the complete HTML now.
+
+  problem:
+    user: |
+      Create a PROBLEM slide.
+      
+      ## Context
+      Target Company: {target_company_name}
+      Pain Points: {pain_points}
+      
+      ## Requirements
+      - Emphasize the severity of the problems.
+      - Use clear, concise bullet points or icons.
+      {content_requirements}
+      
+      {history}
+      
+      {validation_feedback}
+      
+      Generate the complete HTML now.
+
+  solution:
+    user: |
+      Create a SOLUTION slide.
+      
+      ## Context
+      Offering: {services}
+      Addressing: {pain_points}
+      
+      ## Requirements
+      - Clear value proposition.
+      - How it solves the specific problems.
+      {content_requirements}
+      
+      {history}
+      
+      {validation_feedback}
+      
+      Generate the complete HTML now.
+
+  market:
+    user: |
+      Create a MARKET slide.
+      
+      ## Context
+      Company: {company_name}
+      Target: {target_company_name}
+      
+      ## Requirements
+      - TAM, SAM, SOM representation.
+      - Visual growth indicators.
+      - Market trends.
+      {content_requirements}
+      
+      {history}
+      
+      {validation_feedback}
+      
+      Generate the complete HTML now.
+
+  team:
+    user: |
+      Create a TEAM slide.
+      
+      ## Context
+      Company: {company_name}
+      
+      ## Requirements
+      - Key team members.
+      - Roles and background highlights.
+      - Visual placeholders for headshots.
+      {content_requirements}
+      
+      {history}
+      
+      {validation_feedback}
+      
+      Generate the complete HTML now.
+
+  traction:
+    user: |
+      Create a TRACTION slide.
+      
+      ## Context
+      Company: {company_name}
+      
+      ## Requirements
+      - Key milestones.
+      - Growth metrics (users, revenue, etc.).
+      - Logos of existing customers.
+      {content_requirements}
+      
+      {history}
+      
+      {validation_feedback}
+      
+      Generate the complete HTML now.
+
+  contact:
+    user: |
+      Create a CONTACT slide.
+      
+      ## Context
+      Company: {company_name}
+      
+      ## Requirements
+      - Contact information (Email, Website, LinkedIn).
+      - Call to action.
+      - Logo and tagline.
+      {content_requirements}
+      
+      {history}
+      
+      {validation_feedback}
+      
+      Generate the complete HTML now.
